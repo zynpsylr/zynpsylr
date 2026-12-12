@@ -8,7 +8,6 @@
 
 <a href="https://www.linkedin.com/in/zynpsylr/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="https://github.com/zynpsylr?tab=repositories"><img src="https://img.shields.io/badge/Projelerim-7F00FF?style=for-the-badge&logo=github&logoColor=white" alt="Projelerim" /></a>
-<img src="https://komarev.com/ghpvc/?username=zynpsylr&label=Profil+G%C3%B6r%C3%BCnt%C3%BClenme&color=C026D3&style=for-the-badge" alt="Profil görüntülenme" />
 
 </div>
 
