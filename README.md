@@ -1,4 +1,4 @@
-<img width="100%" src="https://raw.githubusercontent.com/zynpsylr/zynpsylr/main/assets/banner.svg?v=2" alt="Zeynep Söyler" />
+<img width="100%" src="https://cdn.jsdelivr.net/gh/zynpsylr/zynpsylr@bf54926/assets/banner.svg" alt="Zeynep Söyler" />
 
 <div align="center">
 
@@ -88,4 +88,4 @@ Python, JavaScript ve TypeScript ile projeler geliştiriyor; web uygulamaları, 
   <sub>✨ Her gün biraz daha öğreniyorum ✨</sub>
 </div>
 
-<img width="100%" src="https://raw.githubusercontent.com/zynpsylr/zynpsylr/main/assets/footer.svg?v=2" alt="" />
+<img width="100%" src="https://cdn.jsdelivr.net/gh/zynpsylr/zynpsylr@bf54926/assets/footer.svg" alt="" />
